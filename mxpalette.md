@@ -11,7 +11,7 @@ A .mxpalette file is a renamed json file describing the palette
      "color3",
      "color4",
      "color5",
-     "color6",
+     "color6"
     ]
 }
 ```
