@@ -21,5 +21,5 @@ example.mxmod
 
 }
 ```
-`version` is the format version (currently 1) of the pack, newer versions of mixolumia-mod-installer may change this newer packs will not work with older versions of mixolumia-mod-installer
+`version` is the format version (currently 1) of the pack, newer versions of mixolumia-mod-installer may change this and newer pack formats will not work with older versions of mixolumia-mod-installer><br>
 `palette` and `music` say weather the pack has mxpalette and mxmusic files
